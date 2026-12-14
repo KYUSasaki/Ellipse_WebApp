@@ -1,0 +1,160 @@
+.caixa-login-cadastro {
+    padding-top: 1.5%;
+    background-color: white;
+    width: 32%;
+    margin: 0 auto;
+
+    border-radius: 2%;
+    border: solid;
+    border-color: var(--cor-detalhes);
+    border-width: 4px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 3%;
+    box-shadow: #797979 6px 10px 10px;
+}
+
+.enunciado {
+    color: var(--cor-detalhes);
+    text-align: center;
+}
+
+.titulo-login-cadastro {
+    font-weight: 400;
+    font-size: 35px;
+}
+
+.descricao-login-cadastro {
+    font-size: 20px;
+    margin-top: 2%;
+}
+
+.mudar-login-cadastro {
+    margin-top: 3%;
+    width: 70%;
+    display: flex;
+    background-color: var(--cor-fundo);
+    border-radius: 6px;
+    padding: 4px;
+    margin-bottom: 2rem;
+    box-shadow: #797979 2px 3px 5px;
+}
+
+.mudar-login-cadastro button {
+    box-shadow: #79797900 0px 0px 0px;
+}
+
+.aba-ativa {
+    flex: 1;
+    padding: 4px 3px;
+    border: none;
+    border-radius: 7px;
+    background-color: var(--cor-detalhes);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.aba-inativa {
+    flex: 1;
+    padding: 4px 3px;
+    border: none;
+    border-radius: 7px;
+    background-color: transparent;
+    color: var(--cor-detalhes);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.formulario-login-cadastro {
+    width: 70%;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.caixas-input {
+    color: var(--cor-detalhes);
+    font-size: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.conjunto-senha {
+    display: flex;
+    width: 100%;
+}
+
+.conjunto-senha input {
+    flex-grow: 1;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+    border-right: none;
+    border-color: var(--cor-detalhes);
+}
+
+.conjunto-senha button {
+    padding: 0 12px;
+    border: 1px solid var(--cor-borda);
+    border-left: none;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao-acesso {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.grupo-caracteristicas {
+    display: flex;
+    justify-content: center;
+    padding-top: 1.5%;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.caracteristicas {
+    color: var(--cor-detalhes);
+    text-align: center;
+    width: 30%;
+    border: solid;
+    border-radius: 10px;
+    margin-inline: 3%;
+    margin-bottom: 5%;
+    padding-inline: 5%;
+    padding-bottom: 1%;
+    background-color: white;
+    box-shadow: #797979 6px 10px 10px;
+}
+
+.imagem-caracteristica {
+    padding-top: 4%;
+    width: 50px;
+}
+
+.titulo-caracteristica {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.descricao-caracteristica {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.input:focus {
+    background-color: var(--cor-fundo);
+}

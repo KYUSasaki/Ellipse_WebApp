@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Baumans&family=Beiruti:wght@200..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+    /* ======================================= */
+    /*        PALETA DE CORES PADRÃO           */
+    /* ======================================= */
+
+    --cor-fundo: #D6D2FF;
+    --cor-detalhes: #1A1069;
+    --cor-fundo-input: #E8E6FF;
+    --cor-erro: #AF3E3E;
+}
+
+body {
+    font-family: "Beiruti", sans-serif;
+}
+
+h1, h2, h3, h4, h5 {
+    margin: 0;
+}
+
+.titulo {
+    margin: auto;
+}
+
+.titulo-ellipse {
+    text-shadow: #797979 1px 3px 4px;
+    text-align: center;
+    font-size: 96px;
+    margin: 3%;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+    font-size: 100%;
+    margin: 0;
+}
+
+input {
+    background-color: var(--cor-fundo-input);
+    padding: 4px;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 7px;
+    border-color: var(--cor-detalhes);
+    box-shadow: #797979 2px 3px 5px;
+    outline: none;
+}
+
+button {
+    /***background-color: var(--cor-detalhes);
+    border: none;
+    padding: 4.5px;
+    border-radius: 7px;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: #797979 2px 3px 5px;
+    outline: none;
+    */
+}

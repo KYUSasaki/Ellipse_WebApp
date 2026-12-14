@@ -1,0 +1,19 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+
+# Dependências e build
+node_modules/
+dist/
+dist-ssr/
+
+# Logs e editores
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+# Mídia pesada e não usada
+frontend/public/dado.webp
+frontend/public/dado2.webp

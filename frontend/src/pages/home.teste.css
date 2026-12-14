@@ -1,0 +1,288 @@
+
+
+
+
+
+
+
+
+
+
+
+.notificacao {
+    vertical-align: middle;
+    height: 30px;
+    width: auto;
+}
+
+.botao-entrar {
+    background-color: #00000096;
+    padding: 0.5rem 3.5rem;
+    border-radius: 5px;
+    border: none;
+    color: #ffffff;
+    font-size: 26px;
+    font-family: 'Baumans', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-entrar:hover {
+    background-color: #b64435;
+}
+
+.main-content {
+    font-family: 'Baumans', sans-serif;
+}
+
+.hero-section {
+    background-image: url('https://res.cloudinary.com/dotqccjgt/image/upload/v1760388979/home-image_qmgqw7.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #45325162;
+    z-index: 1;
+}
+
+.hero-text {
+    color: #eeeeeec4;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    font-weight: 200;
+}
+
+.hero-subtitle {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 200;
+}
+
+.cta-button {
+    background-color: #413278b7;
+    color: white;
+    border: none;
+    padding: 1rem 4rem;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #b64435;
+}
+
+.features {
+    padding: 4rem 2rem;
+    text-align: center;
+    color: #333333;
+}
+
+.section-mesas,
+.section-forms {
+    position: relative;
+    min-height: 400px;
+    padding: 4rem 2rem;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.section-mesas::before,
+.section-forms::before {
+    content: '';
+    background-image: url('https://res.cloudinary.com/dotqccjgt/image/upload/v1760460333/fundo-textura_sxkvbq.png');
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.mesas,
+.forms {
+    font-family: 'Beiruti', sans-serif;
+    color: #ffffff;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.mesas-titulo,
+.forms-titulo {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.mesas-texto {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.mesas-botao,
+.forms-botao {
+    font-family: 'Baumans', sans-serif;
+    background-color: #413278b7;
+    align-self: center;
+    color: white;
+    border: none;
+    margin-top: 2rem;
+    padding: 0.6rem 3rem;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.mesas-botao:hover,
+.forms-botao:hover {
+    background-color: #b64435;
+}
+
+.section-oraculo {
+    background-image: url('https://res.cloudinary.com/dotqccjgt/image/upload/v1760388980/oracle-image_bbfhft.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.section-oraculo::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #45325154;
+    z-index: 1;
+}
+
+.oraculo {
+    color: #ffffff;
+    text-align: left;
+}
+
+.conjunto-imagem-titulo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.conjunto-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.imagem-oraculo {
+    border-radius: 15px;
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.titulo-oraculo {
+    font-family: 'Baumans', sans-serif;
+    font-size: 4.5rem;
+    font-weight: 500;
+    color: #ffffffd8;
+    margin: 0;
+    line-height: 1.1;
+}
+
+.subtitulo-oraculo,
+.texto-oraculo {
+    font-family: 'Beiruti', sans-serif;
+    font-size: 2rem;
+    color: #ffffff;
+    margin: 0;
+}
+
+.forms-titulo {
+    font-family: 'Baumans', sans-serif;
+    color: #ffffffa6;
+}
+
+.forms-texto {
+    font-family: 'Beituti', sans-serif;
+    color: #ffffffa6;
+    font-size: 1.2rem;
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px 15px;
+    width: 100%;
+}
+
+.form-input,
+.form-text-area {
+    width: 100%;
+    background-color: #4a3a60;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 15px;
+    color: #ffffff;
+    font-family: 'Beiruti', sans-serif;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.form-input:focus,
+.form-text-area:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px #6c5b8b;
+}
+
+.form-text-area {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-grupo:has(.form-text-area) .forms-texto {
+    align-self: start;
+    padding-top: 12px;
+}
+
+.footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #343a40;
+    color: white;
+}
